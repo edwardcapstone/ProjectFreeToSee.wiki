@@ -36,4 +36,6 @@ To Be Added
 
 [Blind Deconvolution](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
 
-[Build image Deconvolution](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
+[Build Image Deconvolution](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
+
+[Image Deblurring Using Inertial Measurement Sensors](http://research.microsoft.com/en-us/um/people/larryz/imu_deblurring.pdf)

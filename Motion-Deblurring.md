@@ -35,3 +35,5 @@ To Be Added
 [Sharpening](http://gene.bio.jhu.edu/sharpening/sharpen2.html)
 
 [Blind Deconvolution](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
+
+[Build image Deconvolution](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)

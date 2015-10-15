@@ -19,7 +19,7 @@ The blur kernel is more specifically called a point-spread function (PSF), which
 A big problem with this method is that in areas of high-contrast, it produces ringing. There are many methods to reduce this ringing. One of which is outlined within the Shan, Jia and Agartala method below.
 
 ### Shan, Jia, and Agarwala Method
-
+To Be Added
 
 
 

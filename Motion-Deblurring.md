@@ -1,7 +1,12 @@
 ## Overview
 Image deblurring is the name for the process of removing motion blur from an image. When a photograph is taken in low light (hence high exposure time), with a shaky camera, or of a moving scene, the resulting image may come out blurred. This is due to the scene moving relative to the camera over the exposure time of the image.
 
-There are four kinds of deblurring methods: (1) mechanical stabilization of the optical system within the camera, (2) recording additional data, such as camera movement, and using it to process the image, (3) using data from a series of images to deblur, and finally, the method ProjectFreeToSee will implement, (4) deblurring from a single image with no additional data.
+There are four kinds of deblurring methods: 
+
+1. Mechanically stabilizing the optical system within the camera.
+2. Recording additional data, such as camera movement, and using it to process the image.
+3. Deblurring from a single image with no additional data.
+4. Using data from a series of images to deblur.
 
 ## Single Image Deblurring Methods
 There are a handful of well-known methods to perform deblurring on a single image without additional data from the camera: sharpening, blind deconvolution, and several newer advanced techniques - of particular interest is the method proposed at ACM SIGGRAPH 2008 by Qi Shan, Jiaya Jia, and Aseem Agartala. Some of these methods are outlined below. For more detail on each, examine the references at the bottom of the page.

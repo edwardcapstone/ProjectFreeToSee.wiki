@@ -25,11 +25,11 @@ To Be Added
 
 ## References
 
-# General
+### General
 
 [Image Filtering](http://eeweb.poly.edu/~yao/EE3414/image_filtering.pdf)
 
-# Sharpening
+### Sharpening
 
 [Sharpening](http://gene.bio.jhu.edu/sharpening/sharpen2.html)
 
@@ -37,13 +37,13 @@ To Be Added
 
 [The Effect of Color Space on Image Sharpening Algorithms](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5479483&tag=1)
 
-# Blind Deconvolution
+### Blind Deconvolution
 
 [Blind Deconvolution](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
 
 [Build Image Deconvolution](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
 
-# Motion Deblurring
+### Motion Deblurring
 [Image Motion Deblurring](http://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/AV0506/s0198594.pdf)
 
 [High-quality Motion Deblurring from a Single Image](https://homes.cs.washington.edu/~shanqi/res/deblur_siggraph08.pdf)

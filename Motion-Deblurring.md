@@ -24,22 +24,30 @@ To Be Added
 
 
 ## References
+
+# General
+
+[Image Filtering](http://eeweb.poly.edu/~yao/EE3414/image_filtering.pdf)
+
+# Sharpening
+
+[Sharpening](http://gene.bio.jhu.edu/sharpening/sharpen2.html)
+
+[Basic Unsharp Filter Tutorial](http://homepages.inf.ed.ac.uk/rbf/HIPR2/unsharp.htm)
+
+[The Effect of Color Space on Image Sharpening Algorithms](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5479483&tag=1)
+
+# Blind Deconvolution
+
+[Blind Deconvolution](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
+
+[Build Image Deconvolution](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
+
+# Motion Deblurring
 [Image Motion Deblurring](http://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/AV0506/s0198594.pdf)
 
 [High-quality Motion Deblurring from a Single Image](https://homes.cs.washington.edu/~shanqi/res/deblur_siggraph08.pdf)
 
 [Fast Motion Deblurring](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 
-[Image Filtering](http://eeweb.poly.edu/~yao/EE3414/image_filtering.pdf)
-
-[Sharpening](http://gene.bio.jhu.edu/sharpening/sharpen2.html)
-
-[Basic Unsharp Filter Tutorial](http://homepages.inf.ed.ac.uk/rbf/HIPR2/unsharp.htm)
-
-[Blind Deconvolution](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
-
-[Build Image Deconvolution](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
-
 [Image Deblurring Using Inertial Measurement Sensors](http://research.microsoft.com/en-us/um/people/larryz/imu_deblurring.pdf)
-
-[The Effect of Color Space on Image Sharpening Algorithms](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5479483&tag=1)

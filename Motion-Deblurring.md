@@ -48,6 +48,6 @@ To Be Added
 
 [High-quality Motion Deblurring from a Single Image](https://homes.cs.washington.edu/~shanqi/res/deblur_siggraph08.pdf)
 
-[Fast Motion Deblurring (Paper)](http://cg.postech.ac.kr/research/fast_motion_deblurring/fastdeblur.pdf) -- [Paper](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
+[Fast Motion Deblurring (Paper)](http://cg.postech.ac.kr/research/fast_motion_deblurring/fastdeblur.pdf) -- [Website](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 
 [Image Deblurring Using Inertial Measurement Sensors](http://research.microsoft.com/en-us/um/people/larryz/imu_deblurring.pdf)

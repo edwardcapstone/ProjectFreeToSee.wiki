@@ -27,11 +27,11 @@ To Be Added
 
 ### General
 
-[Image Filtering](http://eeweb.poly.edu/~yao/EE3414/image_filtering.pdf)
+[Image Filtering: Noise Removal, Sharpening, Deblurring (PPT)](http://eeweb.poly.edu/~yao/EE3414/image_filtering.pdf)
 
 ### Sharpening
 
-[Sharpening](http://gene.bio.jhu.edu/sharpening/sharpen2.html)
+[The Principles Behind Digital Image Sharpening](http://gene.bio.jhu.edu/sharpening/sharpen2.html)
 
 [Basic Unsharp Filter Tutorial](http://homepages.inf.ed.ac.uk/rbf/HIPR2/unsharp.htm)
 
@@ -39,15 +39,15 @@ To Be Added
 
 ### Blind Deconvolution
 
-[Blind Deconvolution](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
+[Deblurring with the Blind Deconvolution Algorithm (Mathworks)](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
 
-[Build Image Deconvolution](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
+[Development of Blind Image Deconvolution and its Applications](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
 
 ### Motion Deblurring
-[Image Motion Deblurring](http://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/AV0506/s0198594.pdf)
+[Image Motion Deblurring (Paper)](http://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/AV0506/s0198594.pdf)
 
 [High-quality Motion Deblurring from a Single Image](https://homes.cs.washington.edu/~shanqi/res/deblur_siggraph08.pdf)
 
-[Fast Motion Deblurring](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
+[Fast Motion Deblurring (Website)](http://cg.postech.ac.kr/research/fast_motion_deblurring/) [Paper](http://cg.postech.ac.kr/research/fast_motion_deblurring/fastdeblur.pdf)
 
 [Image Deblurring Using Inertial Measurement Sensors](http://research.microsoft.com/en-us/um/people/larryz/imu_deblurring.pdf)

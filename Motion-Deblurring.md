@@ -30,11 +30,11 @@ To Be Added
 
 ## References
 
-### General
+#### General
 
 [Image Filtering: Noise Removal, Sharpening, Deblurring (PPT)](http://eeweb.poly.edu/~yao/EE3414/image_filtering.pdf)
 
-### Sharpening
+#### Sharpening
 
 [The Principles Behind Digital Image Sharpening](http://gene.bio.jhu.edu/sharpening/sharpen2.html)
 
@@ -42,13 +42,13 @@ To Be Added
 
 [The Effect of Color Space on Image Sharpening Algorithms](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5479483&tag=1)
 
-### Blind Deconvolution
+#### Blind Deconvolution
 
 [Deblurring with the Blind Deconvolution Algorithm (Mathworks)](http://www.mathworks.com/help/images/deblurring-with-the-blind-deconvolution-algorithm.html)
 
 [Development of Blind Image Deconvolution and its Applications](http://imaging.sbes.vt.edu/BIDLib/CT/C064-Jiang-Wang%20blind.pdf)
 
-### Motion Deblurring
+#### Motion Deblurring
 [Image Motion Deblurring (Paper)](http://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/AV0506/s0198594.pdf)
 
 [High-quality Motion Deblurring from a Single Image](https://homes.cs.washington.edu/~shanqi/res/deblur_siggraph08.pdf)
@@ -56,3 +56,5 @@ To Be Added
 [Fast Motion Deblurring (Paper)](http://cg.postech.ac.kr/research/fast_motion_deblurring/fastdeblur.pdf) -- [Website](http://cg.postech.ac.kr/research/fast_motion_deblurring/)
 
 [Image Deblurring Using Inertial Measurement Sensors](http://research.microsoft.com/en-us/um/people/larryz/imu_deblurring.pdf)
+
+[Coded Exposure Photography: Motion Deblurring using Fluttered Shutter](http://delivery.acm.org/10.1145/1150000/1141957/p795-raskar.pdf?ip=169.231.143.188&id=1141957&acc=ACTIVE%20SERVICE&key=CA367851C7E3CE77%2E022A0CC51A76093F%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=556709145&CFTOKEN=98311781&__acm__=1446090121_989914599a35079e20f6901d1549c91e)

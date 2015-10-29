@@ -8,3 +8,4 @@ Check the MATLAB directory for [blinking LEDs tutorial](https://github.com/edwar
 
 [Getting Started (Mathworks)](http://cn.mathworks.com/help/pdf_doc/hdlcoder/hdlcoder_gs.pdf)
 
+[ZedBoard Website](http://zedboard.org/product/zedboard)
